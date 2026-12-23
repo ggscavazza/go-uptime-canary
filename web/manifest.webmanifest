@@ -1,0 +1,8 @@
+{
+  "name": "Uptime Canary Status PWA",
+  "short_name": "CanaryPWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#00ADD8"
+}
